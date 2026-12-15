@@ -1,0 +1,40 @@
+{
+  "name": "johnhenry/hiccup-core",
+  "description": "Framework-free core of Hiccup: value objects, fingerprinting and scrubbing.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "John Henry",
+      "homepage": "https://johnhenry.ie"
+    }
+  ],
+  "homepage": "https://johnhenry.ie/plugins/hiccup/",
+  "support": {
+    "docs": "https://johnhenry.ie/plugins/hiccup/"
+  },
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "twig/twig": "^3.0"
+  },
+  "suggest": {
+    "twig/twig": "Needed to capture template names from Twig runtime errors."
+  },
+  "autoload": {
+    "psr-4": {
+      "johnhenry\\hiccupcore\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "johnhenry\\hiccupcore\\tests\\Support\\": "tests/Support/"
+    }
+  },
+  "extra": {
+    "branch-alias": {
+      "dev-main": "1.x-dev"
+    }
+  }
+}
